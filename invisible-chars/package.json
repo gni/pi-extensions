@@ -1,0 +1,24 @@
+{
+  "name": "pi-extension-invisible-chars",
+  "version": "1.0.0",
+  "description": "pi agent extension to detect, block, and clean invisible and problematic unicode characters in files and user inputs.",
+  "main": "invisible-chars.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": [
+    "pi",
+    "extension",
+    "unicode",
+    "security",
+    "agent"
+  ],
+  "author": "Lucian BLETAN",
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "dependencies": {
+    "typebox": "^0.32.0"
+  }
+}
